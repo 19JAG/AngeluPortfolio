@@ -1,0 +1,765 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: 'IBM Plex Mono' monoscope;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero-section {
+  background: linear-gradient(180deg, #767676ef 0%, #1a1a1aef 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 42px 16px;
+  position: relative;
+}
+
+.social-links {
+  position: absolute;
+  top: 26px;
+  right: 16px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.social-links img {
+  width: 18px;
+  height: 16px;
+}
+
+.navigation-header {
+  background-color: #d9d9d9;
+  border-radius: 28px;
+  padding: 22px 24px;
+  margin-top: 64px;
+  margin-bottom: 64px;
+  width: 100%;
+  max-width: 800px;
+  overflow-x: auto;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: nowrap;
+  min-width: max-content;
+}
+
+.nav-item {
+  font-size: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  color: #de4444;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #ff6b6b;
+  transform: scale(1.05);
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+}
+
+.hero-label {
+  font-size: 12px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  line-height: 16px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.hero-name {
+  font-size: 32px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 28px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #9c9c9c;
+  margin-bottom: 48px;
+}
+
+.cta-button {
+  background-color: #3e8e00;
+  color: #ffffff;
+  border: 1px solid #61b91b;
+  border-radius: 4px;
+  padding: 20px 34px;
+  font-size: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0px 8px 30px #3f8e007f;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #4a9e00;
+  transform: translateY(-2px);
+  box-shadow: 0px 12px 40px #3f8e007f;
+}
+
+.about-section {
+  background: linear-gradient(180deg, #0808087f 0%, #aaa6a6ed 50%, #080808b2 100%);
+  padding: 146px 16px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 64px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #080808;
+  margin-bottom: 102px;
+}
+
+.about-description {
+  font-size: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #4b4848;
+  margin-bottom: 136px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.stat-item {
+  background: linear-gradient(180deg, #171515 0%, #1715157f 100%);
+  padding: 16px;
+  border-radius: 8px;
+  text-align: left;
+  color: white;
+  width: 100%;
+  max-width: 200px;
+}
+.stat-item2 {
+  background: linear-gradient(180deg, #171515 0%, #1715157f 100%);
+  padding: 16px;
+  border-radius: 8px;
+  text-align: left;
+  color: white;
+  width: 100%;
+  max-width: 200px;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.stat-number2 {
+  font-size: 1px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 1;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 14px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.stat-label2 {
+  font-size: 1px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 1;
+  line-height: 1;
+}
+
+.profile-section {
+  background: linear-gradient(180deg, #3b3b3b 0%, #080808 50%, #6e6e6e 100%);
+  padding: 28px 16px;
+  overflow-x: auto;
+}
+
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+  min-width: 800px;
+}
+
+.profile-name {
+  font-size: 32px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+}
+
+.profile-quote {
+  font-size: 24px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+  margin: 102px 0;
+}
+
+.profile-image-large {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+
+.skills-tags {
+  background: linear-gradient(90deg, #9c9c9c 0%, #363636 100%);
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.skill-tag {
+  font-size: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.skills-section {
+  padding: 110px 20px;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 48px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #080808;
+  margin-bottom: 114px;
+}
+
+.design-tools-title {
+  font-size: 32px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000000;
+  text-align: left;
+  margin-bottom: 74px;
+}
+
+.tools-description {
+  font-size: 24px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #000000;
+  margin-bottom: 170px;
+}
+
+.tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+.tool-item {
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.tool-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.services-section {
+  background: linear-gradient(180deg, #948a8a 0%, #2e2b2b 100%);
+  padding: 58px 16px;
+  position: relative;
+}
+
+.services-title {
+  font-size: 48px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #080808;
+  text-align: center;
+  margin-bottom: 138px;
+}
+
+.services-content {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: center;
+}
+
+.services-intro {
+  max-width: 600px;
+}
+
+.services-intro h2 {
+  font-size: 32px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+.services-intro p {
+  font-size: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.services-link {
+  font-size: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.service-item {
+  background-color: #d9d9d9;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.service-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.service-number {
+  font-size: 24px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #000000;
+}
+
+.service-name {
+  font-size: 20px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #000000;
+}
+
+.service-description {
+  font-size: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #000000;
+}
+
+.footer-section {
+  background: linear-gradient(180deg, #1a1a1a 0%, #808080 100%);
+  padding: 84px 16px;
+  text-align: center;
+}
+
+.footer-profile-image {
+  width: 136px;
+  height: 134px;
+  margin: 0 auto 16px;
+  border-radius: 65px;
+}
+
+.footer-name {
+  font-size: 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #948a8a;
+  margin-bottom: 28px;
+}
+
+.footer-title {
+  font-size: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #948a8a;
+  margin-bottom: 100px;
+}
+
+.contact-section {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-size: 32px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #948a8a;
+  margin-bottom: 48px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 30px;
+  justify-content: left;
+}
+
+.contact-item2 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 30px;
+  justify-content: left;
+}
+
+.contact-item3 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 30px;
+  justify-content: left;
+}
+
+.contact-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.contact-icon2 {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  align-items: left;
+}
+
+.contact-icon3 {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.contact-text {
+  font-size: 20px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  color: #948a8a;
+}
+
+.contact-button {
+  background-color: #1a1a1a7f;
+  color: #948a8a;
+  border: 1px solid #948a8a;
+  border-radius: 48px;
+  padding: 24px 34px;
+  font-size: 24px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 48px;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background-color: #948a8a;
+  color: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+.nav-item:focus {
+  outline: 2px solid #de4444;
+  outline-offset: 2px;
+}
+
+.cta-button:focus,
+.contact-button:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* Responsive media queries */
+@media (min-width: 640px) {
+  .hero-section {
+    padding: 42px 24px;
+  }
+  
+  .nav-menu {
+    gap: 48px;
+  }
+  
+  .nav-item {
+    font-size: 24px;
+  }
+  
+  .profile-image {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .hero-name {
+    font-size: 40px;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+  }
+  
+  .stats-container {
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .stat-number {
+    font-size: 40px;
+  }
+  
+  .profile-name {
+    font-size: 48px;
+  }
+  
+  .profile-quote {
+    font-size: 32px;
+  }
+  
+  .skill-tag {
+    font-size: 24px;
+  }
+  
+  .services-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 182px;
+  }
+  
+  .contact-text {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-section {
+    padding: 42px 32px;
+  }
+  
+  .about-section {
+    padding: 146px 32px;
+  }
+  
+  .nav-item {
+    font-size: 28px;
+  }
+  
+  .profile-image {
+    width: 430px;
+    height: 424px;
+  }
+  
+  .hero-name {
+    font-size: 44px;
+  }
+  
+  .hero-title {
+    font-size: 42px;
+  }
+  
+  .section-title {
+    font-size: 96px;
+  }
+  
+  .about-description {
+    font-size: 24px;
+  }
+  
+  .stat-number {
+    font-size: 48px;
+  }
+  
+  .profile-name {
+    font-size: 56px;
+  }
+  
+  .profile-quote {
+    font-size: 36px;
+  }
+  
+  .skills-title {
+    font-size: 72px;
+  }
+  
+  .design-tools-title {
+    font-size: 48px;
+  }
+  
+  .tools-description {
+    font-size: 32px;
+  }
+  
+  .tool-item img {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .services-title {
+    font-size: 72px;
+  }
+  
+  .contact-title {
+    font-size: 40px;
+  }
+  
+  .contact-text {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    padding: 42px 42px;
+  }
+  
+  .about-section {
+    padding: 146px 56px;
+  }
+  
+  .nav-item {
+    font-size: 32px;
+  }
+  
+  .hero-name {
+    font-size: 44px;
+  }
+  
+  .hero-title {
+    font-size: 50px;
+  }
+  
+  .section-title {
+    font-size: 128px;
+  }
+  
+  .about-description {
+    font-size: 32px;
+  }
+  
+  .profile-name {
+    font-size: 64px;
+  }
+  
+  .profile-quote {
+    font-size: 40px;
+  }
+  
+  .skills-title {
+    font-size: 96px;
+  }
+  
+  .design-tools-title {
+    font-size: 64px;
+  }
+  
+  .tools-description {
+    font-size: 40px;
+  }
+  
+  .tool-item img {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .services-title {
+    font-size: 96px;
+  }
+  
+  .services-intro h2 {
+    font-size: 48px;
+  }
+  
+  .services-intro p {
+    font-size: 24px;
+  }
+  
+  .contact-title {
+    font-size: 48px;
+  }
+  
+  .contact-text {
+    font-size: 36px;
+  }
+  
+  .contact-button {
+    font-size: 36px;
+  }
+}
